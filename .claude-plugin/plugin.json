@@ -1,0 +1,12 @@
+{
+  "name": "plan-mode-tasklist",
+  "description": "Gate-coupled multi-phase plan execution — turns milestone plans into TodoWrite tasklists where gates are first-class tasks with structural addBlockedBy coupling, evidence-in-same-message enforcement, and HITL routing via AskUserQuestion.",
+  "version": "1.6.0",
+  "author": {
+    "name": "Ralph Bautista",
+    "url": "https://github.com/ralphhhbenedict"
+  },
+  "homepage": "https://github.com/ralphhhbenedict/plan-mode-tasklist",
+  "repository": "https://github.com/ralphhhbenedict/plan-mode-tasklist",
+  "license": "MIT"
+}
